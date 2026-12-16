@@ -1,0 +1,40 @@
+# Portugal Open Data Scraper Starter
+
+> Zero-dependency Python and Node.js CLI starter for the Portugal Open Data Scraper Apify Actor. Searches Portugal's national open-data catalog on dados.gov.pt and returns one JSON row per dataset with title, description, organization, tags, license, created and modified dates, page URL and source, plus catalogue summary fields.
+
+## Quick facts
+
+- Product: https://apify.com/benthepythondev/portugal-open-data-scraper
+- Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~portugal-open-data-scraper/run-sync-get-dataset-items
+- Auth: Authorization: Bearer $APIFY_TOKEN (free token at https://console.apify.com/settings/integrations)
+- Price: Free $0.002 per result ($2.00 per 1,000 results); Bronze $0.0018 ($1.80); Silver $0.0017 ($1.70); Gold $0.0016 ($1.60); Platinum $0.0015 ($1.50); Diamond $0.0014 ($1.40); Actor Start $0.00005 on Free
+- Limits: query 1 to 200 characters (default transport); maxResults 1 to 1000 (default 10 in the starter, 3 in the Actor)
+- Source: public dados.gov.pt API at https://dados.gov.pt/api/1/datasets/, no dados.gov.pt key needed
+- Derived fields: tag_count, tags_text, license_listed, days_since_modified, records_returned, organizations_returned, licensed_records, latest_modified
+- Last verified: 2026-12-16 against live actor wrlwtOwNk8AAvnVRj
+
+## Files
+
+- python/fetch_portugal_open_data.py: Python 3.9+ CLI, zero dependencies
+- node/fetch_portugal_open_data.mjs: Node.js 18+ CLI, zero dependencies
+- examples/sample-input.json: sample input
+- examples/sample-output.json: three real rows from public run CfZC1afUbyRFOeJXH on 2026-12-16
+- skills/portugal-open-data-scraper-starter/SKILL.md: Agent Skill for coding assistants
+- schema/: input, dataset, output and actor snapshot JSON
+- tests/test_starter.py: unit tests
+
+## Example input
+
+{"query":"transport","maxResults":3}
+
+## Output fields
+
+dataset_id, title, description, organization, tags, license, created_at, last_modified, page_url, source, scraped_at. The starter adds tag_count, tags_text, license_listed, days_since_modified, records_returned, organizations_returned, licensed_records and latest_modified.
+
+## Example command
+
+python3 python/fetch_portugal_open_data.py --query transport --max-results 10 --csv catalog.csv
+
+## Attribution
+
+Data source: https://dados.gov.pt/en/. Independent MIT-licensed starter, not an official dados.gov.pt product.

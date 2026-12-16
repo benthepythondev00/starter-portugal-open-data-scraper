@@ -1,0 +1,26 @@
+{
+  "title": "Portugal Open Data Scraper - Government Datasets Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Dataset query",
+      "type": "string",
+      "description": "Dataset or topic keywords.",
+      "editor": "textfield",
+      "default": "transport",
+      "prefill": "transport"
+    },
+    "maxResults": {
+      "title": "Maximum results",
+      "type": "integer",
+      "description": "Maximum records saved to the default dataset.",
+      "editor": "number",
+      "default": 3,
+      "prefill": 3,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  },
+  "required": []
+}

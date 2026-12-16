@@ -1,0 +1,72 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Result results",
+      "transformation": {
+        "fields": [
+          "dataset_id",
+          "title",
+          "description",
+          "organization",
+          "tags",
+          "license",
+          "created_at",
+          "last_modified",
+          "page_url",
+          "source",
+          "scraped_at"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "dataset_id": {
+            "label": "Dataset Id",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "organization": {
+            "label": "Organization",
+            "format": "text"
+          },
+          "tags": {
+            "label": "Tags",
+            "format": "text"
+          },
+          "license": {
+            "label": "License",
+            "format": "text"
+          },
+          "created_at": {
+            "label": "Created At",
+            "format": "date"
+          },
+          "last_modified": {
+            "label": "Last Modified",
+            "format": "text"
+          },
+          "page_url": {
+            "label": "Page Url",
+            "format": "link"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "scraped_at": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}
